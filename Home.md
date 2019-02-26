@@ -1,4 +1,4 @@
-# Welcome to The [GDST](https://traceability-dialogue.org/) Seafood [Trackathon](https://seafood-trackathon.devpost.com/) wiki!
+# Welcome to The [GDST](https://traceability-dialogue.org/) wiki!
 
 <hr></hr>
 <p><strong>Hackathon Location</strong></p>
