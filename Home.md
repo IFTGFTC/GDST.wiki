@@ -1,12 +1,5 @@
 # Welcome to The [GDST](https://traceability-dialogue.org/) wiki!
 
-<hr></hr>
-<p><strong>Hackathon Location</strong></p>
-
-Rangsit 1 at the Centara Grand Central Plaza Ladprao Bangkok Hotel (Bangkok, Thailand)
-
-Directions: After entering the lobby, take a left and continue past the ballroom until you reach a staircase. Take the staircase down a level. Rangsit 1 is on the left, just past the reception area.
-<hr></hr>
 
 [Canned Tuna Scenario 1950's: Chicken of the Sea Process](https://www.youtube.com/watch?v=OVqg-2N9NU0)
 
