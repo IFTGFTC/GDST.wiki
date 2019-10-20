@@ -1,7 +1,7 @@
 <p>Organization: Global Dialogue on Seafood Traceability</p>
 <p>Challenge Owner Name: Thomas Burke tburke@ift.org</p>
 
-###[Video Link](
+### [Video Pitch](https://vimeo.com/367132698/1dca9295c5)
 
 ## Challenge Statement:
 Consumer packaged goods (CPG) supply chains often communicate pertinent delivery information from suppliers to buyers in Advanced Shipment Notices (ASN) via Electronic Data Interchange (EDI). While ASNs contain key data on products, lots and timing, they do not contain data on the whole pedigree of the products like is include in EPCIS formatted files. Blockchain offers a unique opportunity for sharing whole pedigree data with an indelible linkage of ASNs to the pedigree data. 
