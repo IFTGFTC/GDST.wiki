@@ -24,16 +24,38 @@ Types of Transfer
   * B applyFor A’s Product’s ID. A transfer to B’s address.
   * E.g., B apply for A’s Product’s ID. A transfer to B’s address.
 
- 
+![VeChain](https://www.dropbox.com/s/08frcrqj3e1oxo5/vechain.png?dl=0) 
 
 
 While many seafood products can undergo lengthy supply chains, multiple transformations and a series of ownership changes, it’s generally recognized that high-value seafood supply chains can be much simpler. This challenge chooses to focus on the high-value seafood because the greater incentive for fraud justifies an added layer security.
 
 ### Possible Solution:
-Consider the case where a vessel owner does not know whom will purchase their catch. Could there be a service where they store the Catch and Landing events in EPCIS format with all required KDEs in a public blockchain and make it discoverable through a unique identifier that is affixed to either the catch certificate, container or individual fish (for large, valuable fish). The buyer can then pay for access to the information stored on the Blockchain via smart contract, where the seller is notified, authorizes and receives payment for the pedigree information.
-Open, public blockchains are intended for a wide variety of use cases. Given their decentralized architecture, low cost for supply chain partners, and immutability, it may be an ideal data exchange protocol for testing the EPCIS schema’s interoperability. The challenge consists of devising an Ethereum application for importing and exporting seafood traceability data between Electronic Resource Planning software (e.g. Oracle, SAP) based on the outputs of the GDST including a standardized list of elements defined by the Global Dialogue (the Basic Universal List of KDEs). The goal is to enable middle and end supply chain partners to query the network using the product’s unique identifier and find the pertinent traceability data to mitigate liabilities such as seafood fraud or illegal product introduced in the supply chain.
+A successful solution will resemble a conceptual or actual technological Decentralized App or Wallet that enables parties to transfer the product ownership as a transparent digital asset
+
+Additionally, customer entities that purchase seafood products need access to a high-level output of ownership transfer and immutable timestamp when the action was performed (example: using a QR-Code and a product landing page). Suggested Elements to include:
+* High-level output of catch location could be FAO Major Fishing Areas, the cumulative list of Exclusive Economic Zones (EEZs), or US Seafood Import Monitoring Program (SIMP) Ocean Geographic Codes
+* Each identity information “Company passport” linked to the ownership history need to be shown on the portal;
+* Possibilities to Build additional smart contracts for additional non-fungible token use cases;
+
 ### Resources:
-* [EPCIS Standard 1.2](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
-* [EPCIS and CBV (Core Business Vocabulary) Implementation Guide](https://www.gs1.org/docs/epc/EPCIS_Guideline.pdf)
-* [Ethereum](https://www.ethereum.org)
-* [BUL KDE v4](https://www.dropbox.com/sm/password?cont=https%3A%2F%2Fwww.dropbox.com%2Fs%2Fhur9vutc3l888uz%2FGDST%2520WG2%2520Pilot%2520EPCIS%2520-%2520KDE%2520Xref.xlsx%3Fdl%3D0&content_id=AJa1G7xp8yh6cq6J08QsnUgMLqjYZlY-kJE)
+* [Vechain Github](https://github.com/vechain)
+* [Vechain Wallet Sdk](https://github.com/vechain/wallet-Android-sdk)
+* [Vechain Connex](https://github.com/vechain/connex)
+  * Connex is the standard interface to connect VeChain apps with VeChain blockchain and user. Connex is a set of well-designed APIs for developers, with injected Connex Object in web applications they can easily build decentralized applications.
+* [Vechain Thor Sync Browser](https://github.com/vechain/thor-sync.electron)
+  * Sync provides a seamless experience for users and developers. which is designed to provide the superior user experiences for dApps on the VeChainThor blockchain. It serves as the dApp environment to provide unlimited potential for developers and users.
+* [Inspector](https://inspector.vecha.in/#/contracts) (to open with Sync Browser)
+  * A tool that allows you to deploy and interact with the contract.
+* [Vechain Fungible Token Standard](https://github.com/vechain/VIPs/blob/master/vips/VIP-180.md)
+* [Vechain Non-Fungible Token Standard](https://github.com/vechain/VIPs/blob/master/vips/VIP-181.md)
+* [VechainThor Node Token example](https://github.com/vechain/ThorNode-contracts)
+ 
+* [How to develop on VeChainThor blockchain](https://medium.com/@abyteahead/how-to-develop-a-dapp-on-vechain-i-intro-86ccc48ef079)
+
+
+* [Development resources](https://doc.vechainworld.io/docs)
+
+Tech Support:
+* https://twitter.com/vechaindev
+* https://t.me/VeChainDevCommunity
+* https://gitter.im/vechain/thor
