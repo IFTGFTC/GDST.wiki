@@ -36,7 +36,7 @@ Resources:
 
 <hr></hr>
 
-### [Link to Challenge Statements](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Challenge-Statements)
+### Challenges in the Sidebar
 
 <hr></hr>
 
