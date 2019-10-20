@@ -1,6 +1,15 @@
 1. CTEs and KDEs    
     * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
     * [Critical Tracking Events](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/CTEs)
+2. Challenges
+    * [Blockchain Linked ASNs](https://github.com/IFTGFTC/GDST/wiki/Blockchain-Linked-ASNs)
+    * [Catch Area Tokenization](https://github.com/IFTGFTC/GDST/wiki/Catch-Area-Tokenization)
+    * [Farmed Seafood Nemo](https://github.com/IFTGFTC/GDST/wiki/Farmed-Seafood-Nemo)
+    * [Product Passport](https://github.com/IFTGFTC/GDST/wiki/High-value-Seafood-Passport-Token)
+    * [EPCIS Data Sanitizer](https://github.com/IFTGFTC/GDST/wiki/EPCIS-Data-Sanitizer)
+    * [Tuna Trip Verification](https://github.com/IFTGFTC/GDST/wiki/Tuna-Trip-Verification)
+    * [Data Verification and Food Authentication](https://github.com/IFTGFTC/GDST/wiki/Data-Verification-and-Food-Authentication)
+
 2. Global Food Traceability Center Resources
     * [IFT Food Safety Modernization Act Pilot on Food Traceability](http://www.ift.org/gftc/~/media/Knowledge%20Center/Focus%20Areas/Traceability/IFT_FDA_ProductTracingPilotsFinalReport.pdf)
     * [Guidance Document on the Best Practices in Food Traceability](https://onlinelibrary.wiley.com/doi/full/10.1111/1541-4337.12103)
