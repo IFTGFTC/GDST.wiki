@@ -2,6 +2,7 @@
 <p>Challenge Owner Name: Oliver Teschl oliver.teschl@metronom.com</p>
 
 ### [Video Pitch](https://vimeo.com/367472744/c627ab774e)
+### [Interview](https://vimeo.com/367472607/d6762864c2)
 
 ## Challenge Statement:
 Seafood supply chain actors need the ability to verify the data given to them by suppliers to give credible assurance to external stakeholders about the provenance of the seafood they buy and sell. Most attention to foster better seafood traceability has prioritized accessing data ahead of ensuring data is accurate. The tuna supply chain is a prime example where a methodology for verifying seafood traceability could provide great value to a diverse group of stakeholders.
