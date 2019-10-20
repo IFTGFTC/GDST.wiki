@@ -1,17 +1,23 @@
 <p>Organization: Global Dialogue on Seafood Traceability</p>
 <p>Challenge Owner Name: Thomas Burke tburke@ift.org</p>
-<p>Additional Experts: Jim Lynch JLynch@gs1us.org, Gena Morgan GMorgan@gs1us.org </p>
+
 
 ## Challenge Statement:
-To enable universal, global interoperability there is an opportunity for a portal to store, search and access EPCIS data in XML format on the open, public blockchain.
+Consumer packaged goods (CPG) supply chains often communicate pertinent delivery information from suppliers to buyers in Advanced Shipment Notices (ASN) via Electronic Data Interchange (EDI). While ASNs contain key data on products, lots and timing, they do not contain data on the whole pedigree of the products like is include in EPCIS formatted files. Blockchain offers a unique opportunity for sharing whole pedigree data with an indelible linkage of ASNs to the pedigree data. 
 ### Background:
-Currently, logistics information encoded using the leading industry standard for supply chain visibility, the Electronic Product Code Information Service (EPCIS) XML format, is primarily captured and accessed via EPCIS Query via HTTP, HTTPS or AS2 (See EPCIS Standard Release 1.2). This approach requires that the sender and receiver of traceability information both have EPCIS compliant clients and/or servers; know about each other and have authorized data sharing with each other.
-As part of Working Group 2’s (WG2) pilot work, GDST is gathering traceability data from member companies to leverage EPCIS to format upstream Key Data Elements (KDEs) at Critical Tracking Events (CTEs) to be interoperable to downstream trading partners (i.e. processors and retailers) whom use GS1 standards for logistics and traceability. By designing EPC events and master data elements with upstream seafood traceability operations and devising non-GS1 identifiers and location data, seafood companies may have a common data format to promote interoperable data exchange for end-to-end traceability. Exploring how this data format could be used in an open blockchain environment, such as Ethereum, will highlight this approach to interoperability.
+Electronic Data Interchange (EDI) is a business messaging suite of standards that allow business to communicate purchase orders and acceptances of those orders, among other message types, in an automated and binding manner. 
+EPCIS is an information sharing standard for communicating visibility event data (e.g. production, inspecting, packing, shipping, etc. of goods) between trading partners. In a nutshell, the standard defines a data model for visibility event data and interfaces to capture and share the data. 
+ASNs describe what should happen in a company-to-company transaction while traceability data in EPCIS describes what did happen. These two standards represent key methodologies for sharing data between segmented actors in a supply chain and complement each other’s purposes. 
 ### Possible Solution:
-Consider the case where a vessel owner does not know whom will purchase their catch. Could there be a service where they store the Catch and Landing events in EPCIS format with all required KDEs in a public blockchain and make it discoverable through a unique identifier that is affixed to either the catch certificate, container or individual fish (for large, valuable fish). The buyer can then pay for access to the information stored on the Blockchain via smart contract, where the seller is notified, authorizes and receives payment for the pedigree information.
-Open, public blockchains are intended for a wide variety of use cases. Given their decentralized architecture, low cost for supply chain partners, and immutability, it may be an ideal data exchange protocol for testing the EPCIS schema’s interoperability. The challenge consists of devising an Ethereum application for importing and exporting seafood traceability data between Electronic Resource Planning software (e.g. Oracle, SAP) based on the outputs of the GDST including a standardized list of elements defined by the Global Dialogue (the Basic Universal List of KDEs). The goal is to enable middle and end supply chain partners to query the network using the product’s unique identifier and find the pertinent traceability data to mitigate liabilities such as seafood fraud or illegal product introduced in the supply chain.
+An effective solution to this challenge will demonstrate an indelible link embedded in both an ASN for a goods shipment and for the EPCIS data associated with the goods. The effective solution will also demonstrate how blockchain can be leveraged to share EPCIS-formatted data. It will also highlight how the unique benefits of blockchain contribute to making the linkage immutable. The solution should also showcase how actors can publish and retrieve data in accessible manner.
 ### Resources:
 * [EPCIS Standard 1.2](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
 * [EPCIS and CBV (Core Business Vocabulary) Implementation Guide](https://www.gs1.org/docs/epc/EPCIS_Guideline.pdf)
 * [Ethereum](https://www.ethereum.org)
 * [BUL KDE v4](https://www.dropbox.com/sm/password?cont=https%3A%2F%2Fwww.dropbox.com%2Fs%2Fhur9vutc3l888uz%2FGDST%2520WG2%2520Pilot%2520EPCIS%2520-%2520KDE%2520Xref.xlsx%3Fdl%3D0&content_id=AJa1G7xp8yh6cq6J08QsnUgMLqjYZlY-kJE)
+
+* [Advanced Shipment Notice definition](https://en.wikipedia.org/wiki/Advance_ship_notice)
+* [GS1 EDI Standards and materials](https://www.gs1.org/standards/edi)
+* [EPCIS Standard 1.2](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
+* [EPCIS Standard webpage](https://www.gs1.org/standards/epcis)
+* [Sample ASN](https://images01.insight.com/media/pdf/Example_Vendor856.pdf)
