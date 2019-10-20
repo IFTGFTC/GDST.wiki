@@ -24,7 +24,7 @@ Types of Transfer
   * B applyFor A’s Product’s ID. A transfer to B’s address.
   * E.g., B apply for A’s Product’s ID. A transfer to B’s address.
 
-![VeChain](https://i.imgur.com/a/bcKYfAu) 
+![VeChain](https://i.imgur.com/FgaKzo8.png) 
 
 
 While many seafood products can undergo lengthy supply chains, multiple transformations and a series of ownership changes, it’s generally recognized that high-value seafood supply chains can be much simpler. This challenge chooses to focus on the high-value seafood because the greater incentive for fraud justifies an added layer security.
