@@ -18,6 +18,11 @@
     *  [How to Use Visibility Workbench & FreeEPCIS](https://www.dropbox.com/s/06lrnzms2i42nw1/Screen%20Recording%202019-02-03%20at%205.16.21%20PM.mov?dl=0)
     *  [EPCIS Overview Part 1](https://www.dropbox.com/s/mzy1j2j4cnkp8n4/Screen%20Recording%202019-02-07%20at%203.12.50%20PM.mov?dl=0)
     *  [EPCIS Overview Part 2](https://www.dropbox.com/s/p4f9mk1c14vzoee/Screen%20Recording%202019-02-07%20at%203.30.48%20PM.mov?dl=0)
+    *  [EPCIS Wild-Caught Walk-Through](https://www.dropbox.com/s/3dtmutibwv5c83f/EPCIS%20Wild%20Movie.mp4?dl=0)
+    *  [EPCIS Aquaculture Walk-Through](https://www.dropbox.com/s/6hjsxq3bdaumi3n/EPCIS%20Aqua%20Movie.mp4?dl=0)
+    *  [Data Sharing Protocols Used in Food Traceability](https://www.dropbox.com/s/7tdqlm2jzriwyue/Data%20Sharing%20Movie.mp4?dl=0)
+    *  [Identifiers (e.g. LGTIN, UUID)](https://www.dropbox.com/s/g2hr5no9ygizwc0/Identifier%20Movie.mp4?dl=0)
+    *  [Physical Identification (e.g. Barcodes, RFIDs)](https://www.dropbox.com/s/lpdna06qf287yun/Physical%20ID%20Movie.mp4?dl=0)
 4. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
 5. Tools
     *  [JSON EPCIS Formatter](https://mimasu.nl/)
