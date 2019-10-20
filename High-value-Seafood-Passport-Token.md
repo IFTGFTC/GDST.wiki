@@ -1,7 +1,7 @@
 <p>Organization: Vechain / DNV-GL</p>
 <p>Challenge Owner Name: Arnaud Bauer arnaud.bauer@vechain.org </p>
 
-###[Video Link](https://vimeo.com/367474390/edec31e55e)
+##[Video Link](https://vimeo.com/367474390/edec31e55e)
 
 ## Challenge Statement:
 Seafood traceability can be challenging due to the diverse geographies, species and means of production. High-value seafood further complicates this situation because there is an even greater incentive for fraud. High-value seafood items need a digital passport which can provide transparent proof of their movement through the supply without exposing commercially sensitive information. 
