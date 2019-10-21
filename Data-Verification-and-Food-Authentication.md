@@ -2,6 +2,8 @@
 <p>Challenge Owner Name: Kathleen Chiu, Pablo Ospina, Navjot Sandhu</p>
 <p>Kathleen.chiu@sap.com, n.sandhu@sap.com </p>
 
+### [Video Pitch](https://www.dropbox.com/s/0fsh9jtphf4hct4/C25_Data%20Verification%20and%20Food%20Authentication_Challenge%20video_Kathleen.mp4?dl=0)
+
 ## Challenge Statement:
 Seafood fraud is becoming more of a hot topic in academic literature and popular press. DNA barcoding has been identified as a rapidly developing method to detect fraud within the seafood space. It has already seen adoption from independent labs, universities and even regulatory bodies (FDA). However, it has yet to be scaled to day to day operations within organizations for real impact. 
 ### Background:
@@ -22,4 +24,3 @@ We are looking towards a solution that will attack fraud at its source first wit
 * https://www.norpacexport.com/quality/traceability/
 * https://www.seachoice.org/info-centre/markets/canadian-imports-exports/#5a7153257ff76
 * FISH-BOL and seafood identification: geographically dispersed case studies reveal systemic market substitution across Canada.
-
