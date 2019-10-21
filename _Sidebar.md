@@ -1,6 +1,6 @@
 1. CTEs and KDEs    
     * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/1je269yokiq50fm/InteropGuideCTEKDECharts.docx?dl=0)
-    * [Critical Tracking Events](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/CTEs)
+    * [Critical Tracking Events](https://github.com/IFTGFTC/GDST/wiki/CTEs)
 2. Challenges
     * [Blockchain Linked ASNs](https://github.com/IFTGFTC/GDST/wiki/Blockchain-Linked-ASNs)
     * [Catch Area Tokenization](https://github.com/IFTGFTC/GDST/wiki/Catch-Area-Tokenization)
