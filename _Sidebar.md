@@ -11,7 +11,7 @@
     * [Data Verification and Food Authentication](https://github.com/IFTGFTC/GDST/wiki/Data-Verification-and-Food-Authentication)
 
 2. Global Food Traceability Center Resources
-    * [IFT Food Safety Modernization Act Pilot on Food Traceability](http://www.ift.org/gftc/~/media/Knowledge%20Center/Focus%20Areas/Traceability/IFT_FDA_ProductTracingPilotsFinalReport.pdf)
+    * [IFT Food Safety Modernization Act Pilot on Food Traceability](https://www.ift.org/-/media/gftc/pdfs/ift_fda_producttracingpilotsfinalreport.pdf?la=en&hash=0C3519FD083651860AF89835E1A517AC413C6AF0)
     * [Guidance Document on the Best Practices in Food Traceability](https://onlinelibrary.wiley.com/doi/full/10.1111/1541-4337.12103)
     * [Journal of Food Science Supplement: Collaborating on Interoperable Full-Chain Food Traceability](https://onlinelibrary.wiley.com/toc/17503841/82/S1)
 3. Help Videos
