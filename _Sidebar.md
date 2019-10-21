@@ -25,6 +25,7 @@
     *  [Physical Identification (e.g. Barcodes, RFIDs)](https://www.dropbox.com/s/lpdna06qf287yun/Physical%20ID%20Movie.mp4?dl=0)
 4. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
 5. Tools
+    *  [VeChain Resources](https://github.com/IFTGFTC/GDST/wiki/VeChain-Resources)
     *  [JSON EPCIS Formatter](https://mimasu.nl/)
     *  [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
     *  [EPC Encoder/Decoder](https://www.gs1us.org/tools/epc-encoder-decoder)
