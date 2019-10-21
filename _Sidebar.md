@@ -1,5 +1,5 @@
 1. CTEs and KDEs    
-    * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
+    * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/1je269yokiq50fm/InteropGuideCTEKDECharts.docx?dl=0)
     * [Critical Tracking Events](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/CTEs)
 2. Challenges
     * [Blockchain Linked ASNs](https://github.com/IFTGFTC/GDST/wiki/Blockchain-Linked-ASNs)
