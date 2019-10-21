@@ -22,7 +22,7 @@ The components of a whole chain, interoperable seafood traceability system inclu
 * **Globally Unique Identifiers** for seafood and containers (URLs, GS1 GTIN + Lot, GS1 GTIN + Serial Number, etc.)
 * **Standardized Data Carriers** (Barcoded Labels, RFID, IoT Devices, etc.)
 * **Readers** that work with Data Carriers and enable data collection and sharing (IOS and Android based devices)
-* Uniform **Key Data Elements** and [Critical Tracking Events](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/CTEs) that describe traceability data (examples provided)
+* Uniform **Key Data Elements** and [Critical Tracking Events](https://github.com/IFTGFTC/GDST/wiki/CTEs) that describe traceability data (examples provided)
 * **Master Data** to enable semantic interoperability (EPCIS Master Data, GDSN, FAO Code Lists, etc.)
 * **Standard File Formats** to enable syntactic interoperability (EPCIS XML)
 * Traceability **data sharing technologies** to connect business systems (EPCIS Query, EDI, Blockchain, FTP, Email, API, etc.)
@@ -39,5 +39,4 @@ Resources:
 ### Challenges in the Sidebar
 
 <hr></hr>
-
 
