@@ -27,6 +27,5 @@ A conceptual or actual technological framework that enables regulators or credib
 
 ### Resources:
 * [Examples of tokenization](https://www.ccn.com/wells-fargo-patent-envisions-a-tokenization-system-for-sensitive-data/ https://www.wolfandco.com/insight/how-data-tokenization-can-help-healthcare-entities-improve-their-data-security) 
-* [Examples of VMS Data]( CatchAreaToken_Vessel Trip GPS Coordinates.xlsx)
+* [Examples of VMS Data](https://www.dropbox.com/sh/lm0bmc9xdv64152/AAAj8GFaCdqFY_rWzza7ui39a?dl=0)
 * [Map of authorized geographic area](EEZ, FAO Major Fishing Areas, Indonesian Fishing Management Areas)
-
