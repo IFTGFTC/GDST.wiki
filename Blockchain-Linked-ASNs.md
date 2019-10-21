@@ -17,3 +17,4 @@ An effective solution to this challenge will demonstrate an indelible link embed
 * [EPCIS Standard 1.2](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
 * [EPCIS Standard webpage](https://www.gs1.org/standards/epcis)
 * [Sample ASN](https://images01.insight.com/media/pdf/Example_Vendor856.pdf)
+* [ASN 856 Specification](https://www.hfi-inc.com/wp-content/uploads/2015/10/X124010856Specifications.pdf)
