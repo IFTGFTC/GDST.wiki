@@ -12,11 +12,6 @@ ASNs describe what should happen in a company-to-company transaction while trace
 ### Possible Solution:
 An effective solution to this challenge will demonstrate an indelible link embedded in both an ASN for a goods shipment and for the EPCIS data associated with the goods. The effective solution will also demonstrate how blockchain can be leveraged to share EPCIS-formatted data. It will also highlight how the unique benefits of blockchain contribute to making the linkage immutable. The solution should also showcase how actors can publish and retrieve data in accessible manner.
 ### Resources:
-* [EPCIS Standard 1.2](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
-* [EPCIS and CBV (Core Business Vocabulary) Implementation Guide](https://www.gs1.org/docs/epc/EPCIS_Guideline.pdf)
-* [Ethereum](https://www.ethereum.org)
-* [BUL KDE v4](https://www.dropbox.com/sm/password?cont=https%3A%2F%2Fwww.dropbox.com%2Fs%2Fhur9vutc3l888uz%2FGDST%2520WG2%2520Pilot%2520EPCIS%2520-%2520KDE%2520Xref.xlsx%3Fdl%3D0&content_id=AJa1G7xp8yh6cq6J08QsnUgMLqjYZlY-kJE)
-
 * [Advanced Shipment Notice definition](https://en.wikipedia.org/wiki/Advance_ship_notice)
 * [GS1 EDI Standards and materials](https://www.gs1.org/standards/edi)
 * [EPCIS Standard 1.2](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
