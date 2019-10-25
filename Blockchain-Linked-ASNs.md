@@ -1,3 +1,6 @@
+## Deprecated
+
+
 <p>Organization: Global Dialogue on Seafood Traceability</p>
 <p>Challenge Owner Name: Thomas Burke tburke@ift.org</p>
 
