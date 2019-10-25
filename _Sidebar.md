@@ -9,6 +9,7 @@
     5. [Integration Sea to Land](https://github.com/IFTGFTC/GDST/wiki/Integration-Sea-to-Land)
     6. [Accessible Farmed Seafood Identifiers](https://github.com/IFTGFTC/GDST/wiki/Accessible-Farmed-Seafood-Identifiers)
     7. [Extra Harvest Marketplace](https://github.com/IFTGFTC/GDST/wiki/Extra-Harvest-Marketplace)
+    8. [Highlighting Mangrove Converted Farms](https://github.com/IFTGFTC/GDST/wiki/Highlighting-Mangrove-Converted-Farms)
 
 
 2. Global Food Traceability Center Resources
