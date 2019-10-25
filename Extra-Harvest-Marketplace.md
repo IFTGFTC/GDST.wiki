@@ -1,5 +1,5 @@
 <p>Organization: GDST Secretariat</p>
-<p>Challenge Owner Name: <b>Nathanial</b> Droesch</p>
+<p>Challenge Owner Name: Nathaniel Droesch</p>
 <p>Contact: Nathan.Droesch@wwf.de</p>
 
 
