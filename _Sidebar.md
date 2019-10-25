@@ -2,13 +2,13 @@
     * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/1je269yokiq50fm/InteropGuideCTEKDECharts.docx?dl=0)
     * [Critical Tracking Events](https://github.com/IFTGFTC/GDST/wiki/CTEs)
 2. Challenges
-    * [Catch Area Tokenization](https://github.com/IFTGFTC/GDST/wiki/Catch-Area-Tokenization)
-    * [Farmed Seafood Nemo](https://github.com/IFTGFTC/GDST/wiki/Farmed-Seafood-Nemo)
-    * [Product Passport](https://github.com/IFTGFTC/GDST/wiki/High-value-Seafood-Passport-Token)
-    * [Fisheries App Support](https://github.com/IFTGFTC/GDST/wiki/Fisheries-App-Support)
-    * [Integration Sea to Land](https://github.com/IFTGFTC/GDST/wiki/Integration-Sea-to-Land)
-    * [Accessible Farmed Seafood Identifiers](https://github.com/IFTGFTC/GDST/wiki/Accessible-Farmed-Seafood-Identifiers)
-    * [Extra Harvest Marketplace](https://github.com/IFTGFTC/GDST/wiki/Extra-Harvest-Marketplace)
+    1. [Catch Area Tokenization](https://github.com/IFTGFTC/GDST/wiki/Catch-Area-Tokenization)
+    2. [Farmed Seafood Nemo](https://github.com/IFTGFTC/GDST/wiki/Farmed-Seafood-Nemo)
+    3. [Product Passport](https://github.com/IFTGFTC/GDST/wiki/High-value-Seafood-Passport-Token)
+    4. [Fisheries App Support](https://github.com/IFTGFTC/GDST/wiki/Fisheries-App-Support)
+    5. [Integration Sea to Land](https://github.com/IFTGFTC/GDST/wiki/Integration-Sea-to-Land)
+    6. [Accessible Farmed Seafood Identifiers](https://github.com/IFTGFTC/GDST/wiki/Accessible-Farmed-Seafood-Identifiers)
+    7. [Extra Harvest Marketplace](https://github.com/IFTGFTC/GDST/wiki/Extra-Harvest-Marketplace)
 
 
 2. Global Food Traceability Center Resources
