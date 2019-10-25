@@ -3,7 +3,7 @@
 <p>Contact: Nathan.Droesch@wwf.de</p>
 
 
-### [Video Link]
+### [Video Link](https://drive.google.com/file/d/1ePOCc5YKS3jYOK5fkayy5ctWbf33VOWi/view?usp=sharing)
 
 ## Challenge Statement:
 Fishers and farmers often harvest seafood which does not conform to the principal demand of commercial buyers because it is of a different species, size or grade. To prevent food waste and aid food security, a marketplace is needed to connect consumers to supplies of extra harvest.
