@@ -2,13 +2,10 @@
     * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/1je269yokiq50fm/InteropGuideCTEKDECharts.docx?dl=0)
     * [Critical Tracking Events](https://github.com/IFTGFTC/GDST/wiki/CTEs)
 2. Challenges
-    * [Blockchain Linked ASNs](https://github.com/IFTGFTC/GDST/wiki/Blockchain-Linked-ASNs)
     * [Catch Area Tokenization](https://github.com/IFTGFTC/GDST/wiki/Catch-Area-Tokenization)
     * [Farmed Seafood Nemo](https://github.com/IFTGFTC/GDST/wiki/Farmed-Seafood-Nemo)
     * [Product Passport](https://github.com/IFTGFTC/GDST/wiki/High-value-Seafood-Passport-Token)
-    * [EPCIS Data Sanitizer](https://github.com/IFTGFTC/GDST/wiki/EPCIS-Data-Sanitizer)
-    * [Tuna Trip Verification](https://github.com/IFTGFTC/GDST/wiki/Tuna-Trip-Verification)
-    * [Data Verification and Food Authentication](https://github.com/IFTGFTC/GDST/wiki/Data-Verification-and-Food-Authentication)
+
 
 2. Global Food Traceability Center Resources
     * [IFT Food Safety Modernization Act Pilot on Food Traceability](https://www.ift.org/-/media/gftc/pdfs/ift_fda_producttracingpilotsfinalreport.pdf?la=en&hash=0C3519FD083651860AF89835E1A517AC413C6AF0)
