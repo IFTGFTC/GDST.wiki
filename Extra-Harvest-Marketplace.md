@@ -17,5 +17,5 @@ An effective solution will help steer consumers to harvest which they may be unf
 
 ### Resources:
 * [EPCIS Standard 1.2](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
-• [EPCIS Standard webpage](https://www.gs1.org/standards/epcis)
-• [Sample seafood EPCIS event data – GDST team will supply]
+* [EPCIS Standard webpage](https://www.gs1.org/standards/epcis)
+* [Sample seafood EPCIS event data – GDST team will supply]
