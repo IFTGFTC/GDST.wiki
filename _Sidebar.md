@@ -26,6 +26,8 @@
     *  [Identifiers (e.g. LGTIN, UUID)](https://www.dropbox.com/s/g2hr5no9ygizwc0/Identifier%20Movie.mp4?dl=0)
     *  [Physical Identification (e.g. Barcodes, RFIDs)](https://www.dropbox.com/s/lpdna06qf287yun/Physical%20ID%20Movie.mp4?dl=0)
 4. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
+
+5. [Additional Data Resources](https://github.com/IFTGFTC/GDST/wiki/Data-Sources)
 5. Tools
     *  [VeChain Resources](https://github.com/IFTGFTC/GDST/wiki/VeChain-Resources)
     *  [JSON EPCIS Formatter](https://mimasu.nl/)
